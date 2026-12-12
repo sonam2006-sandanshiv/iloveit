@@ -1,4 +1,4 @@
-# ILoveIt
+# ILoveIt demo repo
 
 **Makeup video discovery across platforms, with ingredient research in one place.** Search any brand, product, shade, or look; explore public video links from YouTube, Instagram, TikTok, and Facebook; and ask the AI Helper questions about published product ingredients.
 
@@ -34,7 +34,7 @@ flowchart LR
   U[Browser] -->|Search query and filters| S[Node.js server]
   S --> Y[YouTube Data API]
   S --> T[Tavily search]
-  S --> A[Apify actors]
+  S --> A[Apify actors] 
   Y --> S
   T --> S
   A --> S
